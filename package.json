@@ -1,0 +1,14 @@
+{
+  "name": "dividend-snowball",
+  "version": "1.0.0",
+  "description": "Project dividend income with DRIP and dividend growth. See when it covers your bills.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "author": "Essa Shakeel (https://www.essashakeel.com)",
+  "homepage": "https://essa-shakeel.github.io/dividend-snowball/",
+  "scripts": {
+    "test": "node --test \"test/*.test.mjs\"",
+    "start": "npx --yes serve ."
+  }
+}

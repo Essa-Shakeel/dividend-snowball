@@ -1,0 +1,11 @@
+{
+  "features": [
+    "Projects after-tax dividend income year by year from a starting yield",
+    "Dividend reinvestment (DRIP) on or off, with the extra income it adds",
+    "Separate dividend growth and price growth rates, plus monthly add-ons",
+    "Finds the first year monthly dividends reach your target income",
+    "Year-by-year table of shares, income and portfolio value"
+  ],
+  "how": "Shares grow with add-ons and, with DRIP on, with reinvested net dividends. Dividend per share is `yield x (1 + dividend growth)^(year - 1)`, taxed at your rate. The target year is the first year where annual net income divided by 12 reaches the target.",
+  "topics": ["dividend-investing", "drip", "passive-income", "etf", "personal-finance"]
+}
